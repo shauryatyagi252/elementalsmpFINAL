@@ -1,0 +1,21 @@
+name: ElementalSMP
+version: 1.0.0
+main: com.elementalsmp.ElementalSMP
+api-version: '1.21'
+author: Kodari
+description: A five-element progression SMP system.
+commands:
+  element:
+    description: Open the ElementalSMP menu and manage elemental progression.
+    usage: /element [info|abilities|roll|cast|leaderboard]
+    aliases: [elements]
+permissions:
+  elemental.use:
+    description: Use elemental abilities.
+    default: true
+  elemental.leaderboard:
+    description: View the elemental leaderboard.
+    default: true
+  elemental.admin:
+    description: Use ElementalSMP administration commands.
+    default: op

@@ -1,0 +1,72 @@
+roll-chances:
+  air: 39.68
+  water: 31.75
+  earth: 19.84
+  fire: 7.94
+  lightning: 0.79
+progression:
+  fire:
+    tr:
+      2: {xp: 100, task: blaze_hunts, task-amount: 3, material: BLAZE_ROD, material-amount: 2}
+      3: {xp: 250, task: nether_survival, task-amount: 6, material: MAGMA_CREAM, material-amount: 3}
+      4: {xp: 450, task: fire_casts, task-amount: 12, material: NETHER_BRICK, material-amount: 12}
+      5: {xp: 700, task: crimson_trials, task-amount: 10, material: CRIMSON_STEM, material-amount: 16}
+      6: {xp: 1000, task: nether_wart, task-amount: 18, material: NETHER_WART, material-amount: 12}
+      7: {xp: 1400, task: blaze_elites, task-amount: 12, material: FIRE_CHARGE, material-amount: 8}
+      8: {xp: 1900, task: glowstone_trials, task-amount: 24, material: GLOWSTONE_DUST, material-amount: 32}
+      9: {xp: 2500, task: quartz_trials, task-amount: 30, material: QUARTZ, material-amount: 32}
+      10: {xp: 3300, task: ancient_fire, task-amount: 5, material: ANCIENT_DEBRIS, material-amount: 4}
+  water:
+    tr:
+      2: {xp: 100, task: kelp_harvest, task-amount: 12, material: KELP, material-amount: 16}
+      3: {xp: 250, task: aquatic_hunts, task-amount: 6, material: PRISMARINE_SHARD, material-amount: 12}
+      4: {xp: 450, task: water_casts, task-amount: 12, material: PRISMARINE_CRYSTALS, material-amount: 8}
+      5: {xp: 700, task: ocean_exploration, task-amount: 8, material: HEART_OF_THE_SEA, material-amount: 1}
+      6: {xp: 1000, task: shell_trials, task-amount: 12, material: NAUTILUS_SHELL, material-amount: 8}
+      7: {xp: 1400, task: sponge_trials, task-amount: 5, material: SPONGE, material-amount: 4}
+      8: {xp: 1900, task: conduit_trials, task-amount: 4, material: CONDUIT, material-amount: 1}
+      9: {xp: 2500, task: turtle_trials, task-amount: 10, material: TURTLE_SCUTE, material-amount: 8}
+      10: {xp: 3300, task: ocean_legend, task-amount: 3, material: TRIDENT, material-amount: 1}
+  air:
+    tr:
+      2: {xp: 100, task: air_travel, task-amount: 100, material: FEATHER, material-amount: 16}
+      3: {xp: 250, task: phantom_hunts, task-amount: 3, material: PHANTOM_MEMBRANE, material-amount: 4}
+      4: {xp: 450, task: air_casts, task-amount: 12, material: WHITE_WOOL, material-amount: 32}
+      5: {xp: 700, task: sky_trials, task-amount: 8, material: GHAST_TEAR, material-amount: 2}
+      6: {xp: 1000, task: breeze_hunts, task-amount: 8, material: BREEZE_ROD, material-amount: 8}
+      7: {xp: 1400, task: chorus_trials, task-amount: 20, material: CHORUS_FRUIT, material-amount: 16}
+      8: {xp: 1900, task: shulker_trials, task-amount: 8, material: SHULKER_SHELL, material-amount: 8}
+      9: {xp: 2500, task: wind_trials, task-amount: 25, material: WIND_CHARGE, material-amount: 16}
+      10: {xp: 3300, task: sky_legend, task-amount: 3, material: ELYTRA, material-amount: 1}
+  earth:
+    tr:
+      2: {xp: 100, task: stone_mining, task-amount: 64, material: DEEPSLATE, material-amount: 32}
+      3: {xp: 250, task: iron_mining, task-amount: 24, material: RAW_IRON, material-amount: 16}
+      4: {xp: 450, task: earth_casts, task-amount: 12, material: RAW_GOLD, material-amount: 16}
+      5: {xp: 700, task: redstone_mining, task-amount: 32, material: REDSTONE, material-amount: 32}
+      6: {xp: 1000, task: diamond_mining, task-amount: 12, material: DIAMOND, material-amount: 8}
+      7: {xp: 1400, task: emerald_trials, task-amount: 12, material: EMERALD, material-amount: 8}
+      8: {xp: 1900, task: crystal_trials, task-amount: 16, material: AMETHYST_SHARD, material-amount: 32}
+      9: {xp: 2500, task: ancient_earth, task-amount: 12, material: NETHERITE_SCRAP, material-amount: 8}
+      10: {xp: 3300, task: mountain_legend, task-amount: 3, material: NETHERITE_INGOT, material-amount: 4}
+  lightning:
+    tr:
+      2: {xp: 150, task: copper_trials, task-amount: 24, material: COPPER_INGOT, material-amount: 32}
+      3: {xp: 350, task: thunder_events, task-amount: 3, material: LIGHTNING_ROD, material-amount: 4}
+      4: {xp: 600, task: lightning_casts, task-amount: 12, material: REDSTONE_BLOCK, material-amount: 8}
+      5: {xp: 950, task: echo_trials, task-amount: 8, material: ECHO_SHARD, material-amount: 4}
+      6: {xp: 1350, task: end_trials, task-amount: 8, material: END_CRYSTAL, material-amount: 2}
+      7: {xp: 1850, task: charged_hunts, task-amount: 6, material: ENCHANTED_GOLDEN_APPLE, material-amount: 1}
+      8: {xp: 2450, task: sculk_trials, task-amount: 12, material: SCULK_CATALYST, material-amount: 2}
+      9: {xp: 3150, task: core_trials, task-amount: 4, material: HEAVY_CORE, material-amount: 1}
+      10: {xp: 4000, task: lightning_legend, task-amount: 3, material: TOTEM_OF_UNDYING, material-amount: 2}
+abilities:
+  default-cooldown: 8
+  default-damage: 4
+messages:
+  prefix: "&8[&bElementalSMP&8] &r"
+  no-element: "&cYou do not have an element yet. Use &e/element roll&c."
+  cooldown: "&cAbility is on cooldown: &e{seconds} seconds&c."
+  locked: "&cThat ability requires TR &e{tr}&c."
+  wrong-element: "&cThat ability belongs to the &e{element}&c element."
+  progressed: "&aYour element advanced to &eTR{tr}&a!"
